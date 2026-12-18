@@ -1,0 +1,9 @@
+CÓMO OBTENER EL APK (sin instalar nada en tu PC)
+1. Crea un repositorio en github.com (puede ser privado) y sube TODO el contenido de esta carpeta,
+   incluida la carpeta oculta .github
+2. Entra en la pestaña "Actions" -> "Build APK" -> "Run workflow". Tarda ~20-30 min la primera vez.
+3. Al terminar, abre la ejecución y descarga el artefacto "ramo-apk" (zip con el .apk).
+4. Pásalo al móvil, ábrelo y permite "instalar apps de fuentes desconocidas".
+
+AJUSTES en main.py: GRID_W, CELL_PX y QUALITY (menos = más fluido, más = más detalle).
+Toca la pantalla para reiniciar la animación.
